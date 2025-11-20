@@ -1,0 +1,1 @@
+# et713-20251120-rails-ng-midterm-repo
